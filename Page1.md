@@ -1,2 +1,2 @@
 This is page 1
-[[Home#asd]]
+[[Página con espacios y - guión]]
